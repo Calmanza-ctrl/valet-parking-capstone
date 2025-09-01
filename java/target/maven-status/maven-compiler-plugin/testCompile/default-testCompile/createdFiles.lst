@@ -1,0 +1,3 @@
+com\techelevator\dao\BaseDaoTest.class
+com\techelevator\dao\JdbcUserDaoTest.class
+com\techelevator\dao\TestingDatabaseConfig.class
